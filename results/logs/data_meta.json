@@ -1,0 +1,25 @@
+{
+  "BTCUSDT": {
+    "asset": "BTCUSDT",
+    "source": "Binance spot daily klines (UTC), file supplied by the authors",
+    "source_path": "BTCUSDT_1d.csv",
+    "source_sha256": "aefd9bbb87aa4da481af5e34de037cd20ca4f84cc46a8576ade48be4d0c9d279",
+    "snapshot_created_utc": "2026-11-24T15:16:18.310079+00:00",
+    "snapshot_sha256": "aefd9bbb87aa4da481af5e34de037cd20ca4f84cc46a8576ade48be4d0c9d279",
+    "quality": {
+      "rows_in_file": 3363,
+      "duplicated_dates": 0,
+      "unsorted_input": false,
+      "non_positive_close": 0,
+      "inconsistent_ohlc": 0,
+      "dropped_incomplete_last_candle": false,
+      "last_candle_volume_ratio": 0.78,
+      "calendar_gaps_forward_filled": 0,
+      "first_date": "2017-08-17",
+      "last_date": "2026-10-31",
+      "n_obs": 3363,
+      "largest_abs_log_return": -0.5026069427414583,
+      "largest_abs_log_return_date": "2020-03-12"
+    }
+  }
+}

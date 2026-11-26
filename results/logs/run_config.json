@@ -1,0 +1,122 @@
+{
+  "config": {
+    "assets": [
+      "BTCUSDT"
+    ],
+    "start": null,
+    "end": "2026-10-31",
+    "lookback": 30,
+    "window": 730,
+    "val_days": 180,
+    "test_folds": [
+      [
+        "F1",
+        "2024-11-01",
+        "2025-04-30"
+      ],
+      [
+        "F2",
+        "2025-05-01",
+        "2025-10-31"
+      ],
+      [
+        "F3",
+        "2025-11-01",
+        "2026-04-30"
+      ],
+      [
+        "F4",
+        "2026-05-01",
+        "2026-10-31"
+      ]
+    ],
+    "incomplete_candle_ratio": 0.5,
+    "holdout_70_20_10": true,
+    "seeds": [
+      1,
+      7,
+      42,
+      123,
+      2025
+    ],
+    "leaky_seeds": [
+      1,
+      7,
+      42
+    ],
+    "lstm": {
+      "units": 64,
+      "layers": 2,
+      "dropout": 0.2,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "max_epochs": 100,
+      "early_stopping_patience": 15,
+      "reduce_lr_factor": 0.5,
+      "reduce_lr_patience": 7,
+      "min_lr": 1e-06,
+      "loss": "mse",
+      "optimizer": "Adam"
+    },
+    "stl": {
+      "period": 7,
+      "seasonal": 13,
+      "trend": 365,
+      "robust": true
+    },
+    "vmd": {
+      "alpha": 1500,
+      "tau": 0.25,
+      "K": 5,
+      "DC": 0,
+      "init": 1,
+      "tol": 1e-07,
+      "add_residual": true
+    },
+    "ceemdan": {
+      "trials": 100,
+      "epsilon": 0.005,
+      "max_imf": 5,
+      "noise_seed": 42
+    },
+    "methods": [
+      "STL",
+      "VMD",
+      "CEEMDAN"
+    ],
+    "run_leaky": true,
+    "run_arima": true,
+    "arima_max_p": 2,
+    "arima_max_q": 2,
+    "run_placebo": true,
+    "placebo": {
+      "n_days": 1600,
+      "seeds": [
+        1,
+        7
+      ],
+      "sim_seed": 2026,
+      "val_days": 180,
+      "test_days": 180
+    },
+    "n_jobs": -1,
+    "chunk_size": 200,
+    "deterministic_ops": true
+  },
+  "quick_test": false,
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "statsmodels": "0.15.0",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "gpu": [],
+    "EMD-signal": "1.10.0",
+    "vmdpy": "0.2",
+    "joblib": "1.6.0"
+  },
+  "started_utc": "2026-11-25T05:03:18.359940+00:00"
+}

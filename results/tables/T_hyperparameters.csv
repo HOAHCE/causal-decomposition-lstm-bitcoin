@@ -1,0 +1,21 @@
+setting,value
+Input length L,30
+Causal decomposition window W (days),730
+LSTM layers x units,2 x 64 (LSTM-L: 2 x 158)
+Dropout after each LSTM layer,0.2
+Output layer,"Dense(1), linear"
+"Optimizer, learning rate","Adam, 0.001"
+Loss,MSE
+Batch size,32
+Maximum epochs,100
+"Early stopping (val. loss), patience","15, restore best weights"
+ReduceLROnPlateau,"factor 0.5, patience 7, min 1e-06"
+Input / target scaling,window-relative values; divided by training SD per fold and component
+Seeds (causal models),"1, 7, 42, 123, 2025"
+Seeds (leaky reference),"1, 7, 42"
+Validation block before each test fold (days),180
+STL,"period 7, seasonal 13, trend 365, robust"
+VMD,"K 5, alpha 1500, tau 0.25, tol 1e-07, DC 0, init 1"
+CEEMDAN,"trials 100, epsilon 0.005, max IMFs 5 + residue, noise seed 42"
+ARIMA,"ARMA(p,q)+constant on log returns, p<=2, q<=2, AIC"
+Software,"TensorFlow 2.21.0, Keras 3.13.2, EMD-signal 1.10.0, vmdpy 0.2, statsmodels 0.15.0"

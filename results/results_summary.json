@@ -1,0 +1,312 @@
+{
+  "quick_test": false,
+  "asset": "BTCUSDT",
+  "data": {
+    "asset": "BTCUSDT",
+    "source": "Binance spot daily klines (UTC), file supplied by the authors",
+    "source_path": "BTCUSDT_1d.csv",
+    "source_sha256": "aefd9bbb87aa4da481af5e34de037cd20ca4f84cc46a8576ade48be4d0c9d279",
+    "snapshot_created_utc": "2026-11-24T15:16:18.310079+00:00",
+    "snapshot_sha256": "aefd9bbb87aa4da481af5e34de037cd20ca4f84cc46a8576ade48be4d0c9d279",
+    "quality": {
+      "rows_in_file": 3363,
+      "duplicated_dates": 0,
+      "unsorted_input": false,
+      "non_positive_close": 0,
+      "inconsistent_ohlc": 0,
+      "dropped_incomplete_last_candle": false,
+      "last_candle_volume_ratio": 0.78,
+      "calendar_gaps_forward_filled": 0,
+      "first_date": "2017-08-17",
+      "last_date": "2026-10-31",
+      "n_obs": 3363,
+      "largest_abs_log_return": -0.5026069427414583,
+      "largest_abs_log_return_date": "2020-03-12"
+    }
+  },
+  "folds": [
+    {
+      "asset": "BTCUSDT",
+      "fold": "F1",
+      "pooled_in_main_results": "True",
+      "train_first_target": "2019-08-17",
+      "train_last_target": "2024-05-04",
+      "n_train": "1723",
+      "val_first_target": "2024-05-05",
+      "val_last_target": "2024-10-31",
+      "n_val": "180",
+      "test_first_target": "2024-11-01",
+      "test_last_target": "2025-04-30",
+      "n_test": "181"
+    },
+    {
+      "asset": "BTCUSDT",
+      "fold": "F2",
+      "pooled_in_main_results": "True",
+      "train_first_target": "2019-08-17",
+      "train_last_target": "2024-11-01",
+      "n_train": "1904",
+      "val_first_target": "2024-11-02",
+      "val_last_target": "2025-04-30",
+      "n_val": "180",
+      "test_first_target": "2025-05-01",
+      "test_last_target": "2025-10-31",
+      "n_test": "184"
+    },
+    {
+      "asset": "BTCUSDT",
+      "fold": "F3",
+      "pooled_in_main_results": "True",
+      "train_first_target": "2019-08-17",
+      "train_last_target": "2025-05-04",
+      "n_train": "2088",
+      "val_first_target": "2025-05-05",
+      "val_last_target": "2025-10-31",
+      "n_val": "180",
+      "test_first_target": "2025-11-01",
+      "test_last_target": "2026-04-30",
+      "n_test": "181"
+    },
+    {
+      "asset": "BTCUSDT",
+      "fold": "F4",
+      "pooled_in_main_results": "True",
+      "train_first_target": "2019-08-17",
+      "train_last_target": "2025-11-01",
+      "n_train": "2269",
+      "val_first_target": "2025-11-02",
+      "val_last_target": "2026-04-30",
+      "n_val": "180",
+      "test_first_target": "2026-05-01",
+      "test_last_target": "2026-10-31",
+      "n_test": "184"
+    },
+    {
+      "asset": "BTCUSDT",
+      "fold": "H70",
+      "pooled_in_main_results": "False",
+      "train_first_target": "2019-08-17",
+      "train_last_target": "2024-01-26",
+      "n_train": "1624",
+      "val_first_target": "2024-01-27",
+      "val_last_target": "2025-11-28",
+      "n_val": "672",
+      "test_first_target": "2025-11-29",
+      "test_last_target": "2026-10-31",
+      "n_test": "337"
+    }
+  ],
+  "rmse_random_walk": 0.022984757647817943,
+  "models": {
+    "RW": {
+      "RMSE": 0.022984757647817943,
+      "MAE": 0.016038888716437067,
+      "ME": 0.00013517474344537376,
+      "U2": 1.0,
+      "R2_OS": 0.0,
+      "DA": NaN,
+      "R2_level": 0.9857367640221083,
+      "RMSE_sd": NaN,
+      "U2_sd": NaN
+    },
+    "ARIMA": {
+      "RMSE": 0.023017353037262454,
+      "MAE": 0.01607433864528436,
+      "ME": -0.0009055247267256422,
+      "U2": 1.0014181306561483,
+      "R2_OS": -0.002838272406854747,
+      "DA": 0.5,
+      "R2_level": 0.9856962810729998,
+      "RMSE_sd": NaN,
+      "U2_sd": NaN
+    },
+    "LSTM": {
+      "RMSE": 0.022987753460290954,
+      "MAE": 0.01608105128138223,
+      "ME": -0.0005578635728831955,
+      "U2": 1.000130339093364,
+      "R2_OS": -0.0002649000282781033,
+      "DA": 0.48630136986301375,
+      "R2_level": 0.9857329856904944,
+      "RMSE_sd": 5.26951151872806e-05,
+      "U2_sd": 0.0022926113033122334
+    },
+    "LSTM-L": {
+      "RMSE": 0.023020253596323096,
+      "MAE": 0.016108701332280182,
+      "ME": -0.0007095988787799775,
+      "U2": 1.0015443255503946,
+      "R2_OS": -0.003092610755613334,
+      "DA": 0.4928767123287671,
+      "R2_level": 0.9856926533851131,
+      "RMSE_sd": 3.224747387008441e-05,
+      "U2_sd": 0.0014029938607226396
+    },
+    "STL-LSTM": {
+      "RMSE": 0.02383704278111979,
+      "MAE": 0.016852180120425823,
+      "ME": 0.00029063384318026074,
+      "U2": 1.037080448981056,
+      "R2_OS": -0.07556933042902125,
+      "DA": 0.4931506849315069,
+      "R2_level": 0.9846589008295078,
+      "RMSE_sd": 0.00014867596425826717,
+      "U2_sd": 0.006468459077808949
+    },
+    "VMD-LSTM": {
+      "RMSE": 0.026123640470372085,
+      "MAE": 0.01893354904072148,
+      "ME": 0.0004688369028316433,
+      "U2": 1.136563668438424,
+      "R2_OS": -0.2918272293522885,
+      "DA": 0.4939726027397261,
+      "R2_level": 0.9815743633850822,
+      "RMSE_sd": 0.00018217674919948865,
+      "U2_sd": 0.007925980860484889
+    },
+    "CEEMDAN-LSTM": {
+      "RMSE": 0.03550288739621062,
+      "MAE": 0.026694415360361247,
+      "ME": -0.0008885242335408569,
+      "U2": 1.5446274413766152,
+      "R2_OS": -1.386259841774453,
+      "DA": 0.5147945205479452,
+      "R2_level": 0.9659642127722045,
+      "RMSE_sd": 0.0005048210512981847,
+      "U2_sd": 0.021963296678314696
+    },
+    "STL-LSTM (leaky)": {
+      "RMSE": 0.021567218921164238,
+      "MAE": 0.01544740105792212,
+      "ME": 0.00038505202294140706,
+      "U2": 0.9383270100832114,
+      "R2_OS": 0.11954032822275378,
+      "DA": 0.5940639269406393,
+      "R2_level": 0.987441795932424,
+      "RMSE_sd": 4.073485513768067e-05,
+      "U2_sd": 0.0017722551510804161
+    },
+    "VMD-LSTM (leaky)": {
+      "RMSE": 0.014076025477019338,
+      "MAE": 0.010538105483196466,
+      "ME": 0.00022140169882815244,
+      "U2": 0.612406956501264,
+      "R2_OS": 0.6249572600785437,
+      "DA": 0.7730593607305937,
+      "R2_level": 0.9946506768987051,
+      "RMSE_sd": 1.9083239137710587e-05,
+      "U2_sd": 0.0008302562693986857
+    },
+    "CEEMDAN-LSTM (leaky)": {
+      "RMSE": 0.009750523756460513,
+      "MAE": 0.007092988859870134,
+      "ME": -0.00015177482686296894,
+      "U2": 0.424216948721501,
+      "R2_OS": 0.8200362367173363,
+      "DA": 0.8429223744292238,
+      "R2_level": 0.99743313437683,
+      "RMSE_sd": 5.44673295447909e-05,
+      "U2_sd": 0.0023697151990619753
+    }
+  },
+  "better_than_rw_after_holm_squared_loss": [
+    "STL-LSTM (leaky)",
+    "VMD-LSTM (leaky)",
+    "CEEMDAN-LSTM (leaky)"
+  ],
+  "leakage_inflation_pct": {
+    "STL": 9.5222544205583,
+    "VMD": 46.117672638376916,
+    "CEEMDAN": 72.53596968707049
+  },
+  "lstm_l_units": 158,
+  "n_components": {
+    "STL": 3,
+    "VMD": 6,
+    "CEEMDAN": 6
+  },
+  "placebo": [
+    {
+      "asset": "PLACEBO",
+      "model": "RW",
+      "RMSE": "0.03849",
+      "U2": "1",
+      "R2_OS": "0",
+      "DA": "nan",
+      "DM p vs RW (one-sided)": ""
+    },
+    {
+      "asset": "PLACEBO",
+      "model": "ARIMA",
+      "RMSE": "0.03908",
+      "U2": "1.015",
+      "R2_OS": "-0.03089",
+      "DA": "0.4889",
+      "DM p vs RW (one-sided)": "0.9792"
+    },
+    {
+      "asset": "PLACEBO",
+      "model": "LSTM",
+      "RMSE": "0.03843 \u00b1 9.6e-05",
+      "U2": "0.9983 \u00b1 0.0025",
+      "R2_OS": "0.003452 \u00b1 0.005",
+      "DA": "0.5306 \u00b1 0.0039",
+      "DM p vs RW (one-sided)": "0.3302"
+    },
+    {
+      "asset": "PLACEBO",
+      "model": "STL-LSTM",
+      "RMSE": "0.03843 \u00b1 1.7e-05",
+      "U2": "0.9983 \u00b1 0.00044",
+      "R2_OS": "0.003301 \u00b1 0.00088",
+      "DA": "0.5139 \u00b1 0.0039",
+      "DM p vs RW (one-sided)": "0.4621"
+    },
+    {
+      "asset": "PLACEBO",
+      "model": "VMD-LSTM",
+      "RMSE": "0.04882 \u00b1 0.00064",
+      "U2": "1.268 \u00b1 0.017",
+      "R2_OS": "-0.6087 \u00b1 0.042",
+      "DA": "0.55 \u00b1 0.0079",
+      "DM p vs RW (one-sided)": "1.0000"
+    },
+    {
+      "asset": "PLACEBO",
+      "model": "CEEMDAN-LSTM",
+      "RMSE": "0.04161 \u00b1 0.0012",
+      "U2": "1.081 \u00b1 0.031",
+      "R2_OS": "-0.169 \u00b1 0.068",
+      "DA": "0.5694 \u00b1 0.035",
+      "DM p vs RW (one-sided)": "0.9418"
+    },
+    {
+      "asset": "PLACEBO",
+      "model": "STL-LSTM (leaky)",
+      "RMSE": "0.03588 \u00b1 0.0001",
+      "U2": "0.932 \u00b1 0.0027",
+      "R2_OS": "0.1313 \u00b1 0.0051",
+      "DA": "0.6389 \u00b1 0.0079",
+      "DM p vs RW (one-sided)": "0.0022"
+    },
+    {
+      "asset": "PLACEBO",
+      "model": "VMD-LSTM (leaky)",
+      "RMSE": "0.02225 \u00b1 0.00028",
+      "U2": "0.578 \u00b1 0.0072",
+      "R2_OS": "0.6659 \u00b1 0.0083",
+      "DA": "0.8056 \u00b1 0.0079",
+      "DM p vs RW (one-sided)": "<0.0001"
+    },
+    {
+      "asset": "PLACEBO",
+      "model": "CEEMDAN-LSTM (leaky)",
+      "RMSE": "0.01959 \u00b1 0.0003",
+      "U2": "0.5088 \u00b1 0.0078",
+      "R2_OS": "0.7411 \u00b1 0.0079",
+      "DA": "0.8611",
+      "DM p vs RW (one-sided)": "<0.0001"
+    }
+  ],
+  "finished_utc": "2026-11-25T15:44:24.664620+00:00"
+}

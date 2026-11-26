@@ -1,0 +1,7 @@
+{
+  "asset": "BTCUSDT",
+  "source": "Binance spot daily klines (UTC), file supplied by the authors",
+  "source_path": "BTCUSDT_1d.csv",
+  "source_sha256": "aefd9bbb87aa4da481af5e34de037cd20ca4f84cc46a8576ade48be4d0c9d279",
+  "snapshot_created_utc": "2026-11-24T15:16:18.310079+00:00"
+}

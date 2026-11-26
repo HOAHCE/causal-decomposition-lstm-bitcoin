@@ -1,0 +1,2 @@
+asset,rows_in_file,duplicated_dates,unsorted_input,non_positive_close,inconsistent_ohlc,dropped_incomplete_last_candle,last_candle_volume_ratio,calendar_gaps_forward_filled,first_date,last_date,n_obs,largest_abs_log_return,largest_abs_log_return_date
+BTCUSDT,3363,0,False,0,0,False,0.78,0,2017-08-17,2026-10-31,3363,-0.5026069427414583,2020-03-12

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Causal versus full-series signal decomposition for one-day-ahead Bitcoin forecasting with LSTM: code, data and results"
+type: software
+authors:
+  - family-names: "Tran Thai"
+    given-names: "Hoa"
+  - family-names: "Nguyen-Dinh"
+    given-names: "Cuong H."
+  - family-names: "Le"
+    given-names: "Thanh Manh"
+  - family-names: "Pham-Quoc"
+    given-names: "Khang"
+repository-code: "https://github.com/HOAHCE/causal-decomposition-lstm-bitcoin"
+license: MIT
+date-released: "2026-11-26"
+keywords:
+  - Bitcoin forecasting
+  - signal decomposition
+  - data leakage
+  - long short-term memory
+  - variational mode decomposition
+  - CEEMDAN
+  - STL
